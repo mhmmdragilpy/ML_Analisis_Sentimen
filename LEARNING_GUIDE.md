@@ -69,14 +69,15 @@ flowchart TD
 ## 🚀 4. Panduan Eksekusi (Google Colab & GitHub Setup)
 
 ### A. Menjalankan di Google Colab (1-Klik via GitHub)
-1. Push folder `ML_Analisis_Sentimen` ini ke repository GitHub kamu.
-2. Buka browser dan akses link format Colab berikut:
-   ```text
-   https://colab.research.google.com/github/[USERNAME_GITHUB]/[NAMA_REPO]/blob/main/ML_Analisis_Sentimen/notebook.ipynb
-   ```
+1. Repository GitHub tugas ini sudah dibuat di: [https://github.com/mhmmdragilpy/ML_Analisis_Sentimen](https://github.com/mhmmdragilpy/ML_Analisis_Sentimen)
+2. Klik link 1-Klik Google Colab berikut untuk langsung membuka notebook:
+   
+   👉 **[Buka Notebook di Google Colab (GPU T4)](https://colab.research.google.com/github/mhmmdragilpy/ML_Analisis_Sentimen/blob/main/notebook.ipynb)**
+
 3. Di Colab, pastikan memilih Hardware Accelerator **GPU T4**:
    `Runtime` $\rightarrow$ `Change runtime type` $\rightarrow$ `T4 GPU`.
 4. Jalankan cell pertama untuk memastikan GPU terdeteksi dan dependensi terinstall.
+
 
 ### B. Pengingat Langkah Git Commit & Push
 Buka terminal lokal kamu dan jalankan perintah berikut untuk mengunggah ke GitHub:
